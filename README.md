@@ -1,3 +1,7 @@
+based on[kill-console/pythonshootgame](https://github.com/kill-console/pythonshootgame)
+
+license: GPL
+
 # PythonShootGame
 
 A simple shoot game written in Python.
