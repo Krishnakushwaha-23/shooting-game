@@ -1,4 +1,4 @@
-based on[kill-console/pythonshootgame](https://github.com/kill-console/pythonshootgame)
+based on [kill-console/pythonshootgame](https://github.com/kill-console/pythonshootgame)
 
 license: GPL
 
